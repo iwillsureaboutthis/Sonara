@@ -1,4 +1,4 @@
-package = com.metrolist.shared.deviceconnect.crypto
+package = com.sonara.shared.deviceconnect.crypto
 language = C
 ---
 #include <stddef.h>

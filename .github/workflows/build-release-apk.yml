@@ -12,11 +12,13 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Clone submodules
+      - name: Clone submodules (pinned commits)
         run: |
           rm -rf opusDecoder/src/main/jni/libopus metroproto
-          git clone --depth 1 https://github.com/xiph/opus.git opusDecoder/src/main/jni/libopus
-          git clone --depth 1 https://github.com/MetrolistGroup/metroproto.git metroproto
+          git clone https://github.com/xiph/opus.git opusDecoder/src/main/jni/libopus
+          git -C opusDecoder/src/main/jni/libopus checkout a8b2545eec71e0f53ecead2d583e7b6baa42684d
+          git clone https://github.com/MetrolistGroup/metroproto.git metroproto
+          git -C metroproto checkout c65557e90e90c23e62101e69bbdc98af9f6c7ce5
 
       - name: Set up JDK 25
         uses: actions/setup-java@v4

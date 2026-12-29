@@ -28,6 +28,7 @@ import org.objectweb.asm.Opcodes
 import org.w3c.dom.Element
 import org.w3c.dom.Node
 import java.util.Locale
+import java.util.Properties
 import java.util.zip.ZipFile
 import javax.xml.parsers.DocumentBuilderFactory
 import javax.xml.stream.XMLInputFactory
@@ -159,12 +160,12 @@ abstract class GenerateLauncherAliasesTask : DefaultTask() {
         icon: String,
     ) = """
         <activity-alias
-            android:name="com.metrolist.android.$name"
+            android:name="com.sonara.android.$name"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/$icon"
             android:label="${'$'}{appLabel}"
-            android:targetActivity="com.metrolist.android.MainActivity">
+            android:targetActivity="com.sonara.android.MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -344,14 +345,14 @@ sentry {
     ignoredFlavors.set(setOf("foss"))
     if (!includeCrashReporting) ignoredBuildTypes.add("release")
     tracingInstrumentation.enabled.set(false)
-    // Sonara Sentry: DSN is in SentryManager; mapping upload needs SENTRY_AUTH_TOKEN + org/project env, not Metrolist.
+    // Sonara Sentry: DSN is in SentryManager; mapping upload needs SENTRY_AUTH_TOKEN + org/project env, not Sonara.
     org.set(providers.environmentVariable("SENTRY_ORG"))
     projectName.set(providers.environmentVariable("SENTRY_PROJECT"))
     authToken.set(sentryAuthToken)
 }
 
 android {
-    namespace = "com.metrolist.android"
+    namespace = "com.sonara.android"
     compileSdk {
         version = release(37) { minorApiLevel = 2 }
     }
@@ -372,7 +373,7 @@ android {
         applicationId = "com.sonara.music"
         minSdk = 24
         targetSdk = 37
-        versionCode = 226
+        versionCode = 1
         versionName = appVersion
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -397,10 +398,26 @@ android {
         }
     }
 
-    val keystorePath = System.getenv("KEYSTORE_PATH") ?: ""
-    val storePassword = System.getenv("KEYSTORE_PASSWORD") ?: ""
-    val keyAliasName = System.getenv("KEY_ALIAS") ?: ""
-    val keyPasswordVal = System.getenv("KEY_PASSWORD") ?: ""
+    // Fixed Sonara release signing: CI env vars win; otherwise the bundled
+    // sonara-release.p12 + signing.properties at the project root are used, so
+    // every build carries the same signature and installs over the previous one.
+    val localKeystore = rootProject.file("sonara-release.p12")
+    val localSigningProps =
+        rootProject.file("signing.properties").takeIf { it.exists() }?.let { file ->
+            Properties().apply { file.inputStream().use { load(it) } }
+        }
+    val keystorePath =
+        System.getenv("KEYSTORE_PATH")?.takeIf { it.isNotBlank() }
+            ?: if (localKeystore.exists()) localKeystore.absolutePath else ""
+    val storePassword =
+        System.getenv("KEYSTORE_PASSWORD")?.takeIf { it.isNotBlank() }
+            ?: localSigningProps?.getProperty("storePassword") ?: ""
+    val keyAliasName =
+        System.getenv("KEY_ALIAS")?.takeIf { it.isNotBlank() }
+            ?: localSigningProps?.getProperty("keyAlias") ?: ""
+    val keyPasswordVal =
+        System.getenv("KEY_PASSWORD")?.takeIf { it.isNotBlank() }
+            ?: localSigningProps?.getProperty("keyPassword") ?: ""
 
     val hasReleaseSigning =
         keystorePath.isNotBlank() &&
@@ -414,6 +431,7 @@ android {
         }
         val releaseConfig = signingConfigs["release"]
         releaseConfig.storeFile = File(keystorePath)
+        releaseConfig.storeType = if (keystorePath.endsWith(".p12", ignoreCase = true)) "PKCS12" else "JKS"
         releaseConfig.storePassword = storePassword
         releaseConfig.keyAlias = keyAliasName
         releaseConfig.keyPassword = keyPasswordVal
@@ -563,7 +581,7 @@ androidComponents {
                         "outputs/apk/" + listOfNotNull(variant.flavorName, variant.buildType).joinToString("/"),
                     ),
                 )
-                resourceRoot.set("assets/composeResources/com.metrolist.shared.generated.resources")
+                resourceRoot.set("assets/composeResources/com.sonara.shared.generated.resources")
                 beatweaveLicenses.set(
                     rootProject.layout.projectDirectory.dir("shared/src/commonMain/composeResources/files/licenses/beatweave"),
                 )

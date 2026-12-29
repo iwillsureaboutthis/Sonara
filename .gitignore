@@ -94,6 +94,10 @@ HANDOFF.md
 .mcp.json
 /*.flatpak
 
+# Sonara release signing (never commit/publish)
+*.p12
+signing.properties
+
 /metroproto/
 /opusDecoder/src/main/jni/libopus/
 
