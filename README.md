@@ -53,14 +53,11 @@
 - **Android SDK** (`compileSdk 37.2`, `minSdk 24`)
 - **Git**
 
-### 1. Clone the repository & submodules
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/iwillsureaboutthis/sonara-android-build.git
 cd sonara-android-build
-
-git clone --depth 1 https://github.com/xiph/opus.git opusDecoder/src/main/jni/libopus
-git clone --depth 1 https://github.com/MetrolistGroup/metroproto.git metroproto
 ```
 
 ### 2. Build the Release APK
@@ -80,7 +77,7 @@ androidApp/build/outputs/apk/standard/release/androidApp-standard-release.apk
 
 Every push to `main` (or manual dispatch) runs the [Build Release APK](.github/workflows/build-release-apk.yml) workflow on GitHub Actions:
 1. Sets up **Eclipse Temurin JDK 25** and **Android SDK**
-2. Clones native `libopus` and `metroproto` dependencies
+2. Prepares native audio & protobuf dependencies
 3. Compiles `:androidApp:assembleStandardRelease`
 4. Uploads `sonara-standard-release-apk` as a downloadable build artifact
 
