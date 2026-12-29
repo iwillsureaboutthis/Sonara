@@ -7,7 +7,7 @@
       <img src="https://img.shields.io/badge/Version-5.0.2-7C4DFF?style=for-the-badge&labelColor=0d1117" alt="Version 5.0.2" />
       <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=for-the-badge&labelColor=0d1117" alt="GPL-3.0 License" /></a>
       <img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024%2B)-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=0d1117" alt="Android 7.0+" />
-      <a href="https://github.com/iwillsureaboutthis/sonara-android-build/actions/workflows/build-release-apk.yml"><img src="https://img.shields.io/badge/Build-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=0d1117" alt="GitHub Actions" /></a>
+      <a href="https://github.com/iwillsureaboutthis/Sonara/actions/workflows/build-release-apk.yml"><img src="https://img.shields.io/badge/Build-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=0d1117" alt="GitHub Actions" /></a>
     </p>
     <p>
       <img src="https://img.shields.io/badge/Kotlin-Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=0d1117" alt="Kotlin Multiplatform" />
@@ -56,8 +56,8 @@
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/iwillsureaboutthis/sonara-android-build.git
-cd sonara-android-build
+git clone https://github.com/iwillsureaboutthis/Sonara.git
+cd Sonara
 ```
 
 ### 2. Build the Release APK
