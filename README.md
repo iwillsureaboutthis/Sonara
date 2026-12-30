@@ -7,7 +7,7 @@
     <a href="https://github.com/iwillsureaboutthis/Sonara/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.0-7C4DFF?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Release v1.0.0" /></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-2F81F7?style=for-the-badge&labelColor=0d1117" alt="GPL-3.0 License" /></a>
     <a href="https://github.com/iwillsureaboutthis/Sonara/releases/latest"><img src="https://img.shields.io/badge/APK-19.1%20MB-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=0d1117" alt="APK Size" /></a>
-    <img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024%2B)-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=0d1117" alt="Android 7.0+" />
+    <img src="https://img.shields.io/badge/Android-7.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=0d1117" alt="Android 7.0+" />
     <a href="https://github.com/iwillsureaboutthis/Sonara/actions/workflows/build-release-apk.yml"><img src="https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=0d1117" alt="GitHub Actions" /></a>
   </p>
 
@@ -35,48 +35,14 @@
 
 ## ✨ Features
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🎵 Seamless Streaming</h3>
-      <p>Stream songs, albums, artists, playlists, and podcasts with uninterrupted background playback and full queue control.</p>
-    </td>
-    <td width="50%">
-      <h3>📥 Offline Downloads</h3>
-      <p>Save tracks, albums, and playlists locally for offline listening anytime, anywhere.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>📝 Synced Lyrics</h3>
-      <p>Follow along with real-time time-synced lyrics, complete with romanization and translation support.</p>
-    </td>
-    <td width="50%">
-      <h3>🤝 Listen Together</h3>
-      <p>Create or join synchronized real-time listening rooms and enjoy music together with friends.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🔊 Native Audio Engine</h3>
-      <p>Built-in <code>libopus</code> native decoder, integrated equalizer, skip silence, and playback speed/pitch controls.</p>
-    </td>
-    <td width="50%">
-      <h3>🎨 Material You & Icons</h3>
-      <p>Wallpaper-matched dynamic colors, smooth liquid background visuals, and custom Sonara app icon packs.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🚗 Android Auto & Cast</h3>
-      <p>Full Android Auto support for in-car playback alongside local Cast and DLNA streaming.</p>
-    </td>
-    <td width="50%">
-      <h3>🔒 Ad-Free & Private</h3>
-      <p>Zero ads, zero tracking, and local-first library, playlists, and playback history management.</p>
-    </td>
-  </tr>
-</table>
+- 🎵 **Seamless Streaming** — Stream songs, albums, artists, playlists, and podcasts with uninterrupted background playback and full queue control.
+- 📥 **Offline Downloads** — Save tracks, albums, and playlists locally for offline listening anytime, anywhere.
+- 📝 **Synced Lyrics** — Follow along with real-time time-synced lyrics, complete with romanization and translation support.
+- 🤝 **Listen Together** — Create or join synchronized real-time listening rooms and enjoy music together with friends.
+- 🔊 **Native Audio Engine** — Built-in `libopus` native decoder, integrated equalizer, skip silence, and playback speed/pitch controls.
+- 🎨 **Material You & Icons** — Wallpaper-matched dynamic colors, smooth liquid background visuals, and custom Sonara app icon packs.
+- 🚗 **Android Auto & Cast** — Full Android Auto support for in-car playback alongside local Cast and DLNA streaming.
+- 🔒 **Ad-Free & Private** — Zero ads, zero tracking, and local-first library, playlists, and playback history management.
 
 <img src="assets/sonara-divider.svg" alt="" width="100%" />
 
