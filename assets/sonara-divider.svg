@@ -1,0 +1,20 @@
+<svg width="1200" height="28" viewBox="0 0 1200 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="divGrad" x1="0" y1="14" x2="1200" y2="14" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C4DFF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#7C4DFF" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#448AFF" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#00E5FF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="40" y1="14" x2="540" y2="14" stroke="url(#divGrad)" stroke-width="2" stroke-linecap="round"/>
+  <rect x="564" y="8" width="4" height="12" rx="2" fill="#7C4DFF"/>
+  <rect x="574" y="4" width="4" height="20" rx="2" fill="#536DFE"/>
+  <rect x="584" y="9" width="4" height="10" rx="2" fill="#448AFF"/>
+  <rect x="594" y="2" width="4" height="24" rx="2" fill="#18FFFF"/>
+  <rect x="604" y="7" width="4" height="14" rx="2" fill="#448AFF"/>
+  <rect x="614" y="4" width="4" height="20" rx="2" fill="#536DFE"/>
+  <rect x="624" y="8" width="4" height="12" rx="2" fill="#7C4DFF"/>
+  <line x1="652" y1="14" x2="1160" y2="14" stroke="url(#divGrad)" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,31 +1,26 @@
-<div style="display: flex; gap: 1.5rem; align-items: center;">
-  <img src="assets/sonara-logo.svg" alt="Sonara app icon" width="180" height="180" />
-  <div>
-    <h1>Sonara</h1>
-    <h3>A Material Design YouTube Music client for Android</h3>
-    <p>
-      <a href="https://github.com/iwillsureaboutthis/Sonara/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.0-7C4DFF?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Release v1.0.0" /></a>
-      <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-2F81F7?style=for-the-badge&labelColor=0d1117" alt="GPL-3.0 License" /></a>
-      <a href="https://github.com/iwillsureaboutthis/Sonara/releases/latest"><img src="https://img.shields.io/badge/APK-19.1%20MB-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=0d1117" alt="APK Size" /></a>
-    </p>
-    <p>
-      <img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024%2B)-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=0d1117" alt="Android 7.0+" />
-      <img src="https://img.shields.io/badge/Kotlin-Multiplatform-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=0d1117" alt="Kotlin Multiplatform" />
-      <img src="https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white&labelColor=0d1117" alt="Jetpack Compose" />
-      <a href="https://github.com/iwillsureaboutthis/Sonara/actions/workflows/build-release-apk.yml"><img src="https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=0d1117" alt="GitHub Actions" /></a>
-    </p>
-  </div>
+<div align="center">
+  <img src="assets/sonara-banner.svg" alt="Sonara Banner" width="100%" />
+
+  <br><br>
+
+  <p>
+    <a href="https://github.com/iwillsureaboutthis/Sonara/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.0-7C4DFF?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="Release v1.0.0" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-2F81F7?style=for-the-badge&labelColor=0d1117" alt="GPL-3.0 License" /></a>
+    <a href="https://github.com/iwillsureaboutthis/Sonara/releases/latest"><img src="https://img.shields.io/badge/APK-19.1%20MB-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=0d1117" alt="APK Size" /></a>
+    <img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024%2B)-3DDC84?style=for-the-badge&logo=android&logoColor=white&labelColor=0d1117" alt="Android 7.0+" />
+    <a href="https://github.com/iwillsureaboutthis/Sonara/actions/workflows/build-release-apk.yml"><img src="https://img.shields.io/badge/CI-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=0d1117" alt="GitHub Actions" /></a>
+  </p>
+
+  <p>
+    <a href="#-features">✨ Features</a> &nbsp;•&nbsp;
+    <a href="#-download">📲 Download</a> &nbsp;•&nbsp;
+    <a href="#%EF%B8%8F-tech-stack">🛠️ Tech Stack</a> &nbsp;•&nbsp;
+    <a href="#%EF%B8%8F-building-from-source">🏗️ Build</a> &nbsp;•&nbsp;
+    <a href="#-license">📄 License</a>
+  </p>
 </div>
 
-<p align="center">
-  <a href="#-features">Features</a> •
-  <a href="#-download">Download</a> •
-  <a href="#%EF%B8%8F-tech-stack">Tech Stack</a> •
-  <a href="#%EF%B8%8F-building-from-source">Build</a> •
-  <a href="#-license">License</a>
-</p>
-
----
+<img src="assets/sonara-divider.svg" alt="" width="100%" />
 
 > [!NOTE]
 > **Sonara** brings together **Material You** dynamic theming, native `libopus` audio decoding, offline playback, and real-time synced lyrics in a fast, ad-free Android music player.
@@ -36,7 +31,7 @@
 >   <p>You use Sonara at your own risk. You are solely responsible for any consequences. Sonara's contributors are not liable for damages, claims, or actions against your account.</p>
 > </details>
 
----
+<img src="assets/sonara-divider.svg" alt="" width="100%" />
 
 ## ✨ Features
 
@@ -83,18 +78,18 @@
   </tr>
 </table>
 
----
+<img src="assets/sonara-divider.svg" alt="" width="100%" />
 
 ## 📲 Download
 
 <div align="center">
-  <p>Get the latest signed Release APK directly from the Releases tab:</p>
+  <p>Grab the latest signed Release APK directly from the Releases page:</p>
   <a href="https://github.com/iwillsureaboutthis/Sonara/releases/latest">
     <img src="https://img.shields.io/badge/Download%20Sonara-v1.0.0%20APK-7C4DFF?style=for-the-badge&logo=android&logoColor=white&labelColor=0d1117" alt="Download Sonara v1.0.0 APK" />
   </a>
 </div>
 
----
+<img src="assets/sonara-divider.svg" alt="" width="100%" />
 
 ## 🛠️ Tech Stack
 
@@ -106,7 +101,7 @@
   <img src="https://img.shields.io/badge/Native-libopus%20%2F%20NDK-00599C?style=for-the-badge&logo=cplusplus&logoColor=white&labelColor=0d1117" alt="libopus NDK" />
 </p>
 
----
+<img src="assets/sonara-divider.svg" alt="" width="100%" />
 
 ## 🏗️ Building from Source
 
@@ -135,7 +130,7 @@ Every push to `main` (or manual dispatch) runs [Build Release APK](.github/workf
 
 </details>
 
----
+<img src="assets/sonara-divider.svg" alt="" width="100%" />
 
 ## 📄 License
 
